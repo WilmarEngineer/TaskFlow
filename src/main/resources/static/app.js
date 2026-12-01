@@ -2,7 +2,7 @@
    TASKFLOW - SPRING BOOT + MYSQL (PARTE 1 DE 6)
    ========================================================= */
 
-const API_URL = 'http://localhost:8080';
+const API_URL = '';
 
 const API = {
     async get(endpoint) {
